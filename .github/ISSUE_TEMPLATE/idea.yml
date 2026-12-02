@@ -1,0 +1,33 @@
+name: Idea
+description: Something the explainer should find, or a document section that's missing.
+title: "[Idea] "
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - xpp-repo-explainer
+        - design-doc-writer
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: One or two sentences, for example "List the number sequences each model sets up in code".
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it helps
+      description: What a newcomer or a reader of the document would get from it.
+  - type: textarea
+    id: example
+    attributes:
+      label: A small example
+      description: Made-up code or folder layout that shows it. No customer code.
+      render: text

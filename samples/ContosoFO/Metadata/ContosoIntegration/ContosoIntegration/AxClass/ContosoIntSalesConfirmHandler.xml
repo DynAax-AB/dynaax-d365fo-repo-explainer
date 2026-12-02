@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxClass xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoIntSalesConfirmHandler</Name>
+	<SourceCode>
+		<Declaration><![CDATA[
+/// <summary>
+/// Listens for confirmed sales orders and tells the warehouse system.
+/// </summary>
+final class ContosoIntSalesConfirmHandler
+{
+}
+]]></Declaration>
+		<Methods>
+			<Method>
+				<Name>onOrderConfirmed</Name>
+				<Source><![CDATA[
+    [SubscribesTo(classStr(ContosoSalesOrderConfirmService), delegateStr(ContosoSalesOrderConfirmService, orderConfirmed))]
+    public static void onOrderConfirmed(SalesId _salesId, CustAccount _custAccount)
+    {
+        ContosoIntWmsClient::construct().sendOrderConfirmed(_salesId, _custAccount);
+    }
+
+]]></Source>
+			</Method>
+		</Methods>
+	</SourceCode>
+</AxClass>

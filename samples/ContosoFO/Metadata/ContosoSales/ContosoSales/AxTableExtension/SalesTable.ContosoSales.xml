@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxTableExtension xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>SalesTable.ContosoSales</Name>
+	<FieldGroupExtensions />
+	<FieldGroups />
+	<FieldModifications />
+	<Fields>
+		<AxTableField xmlns="" i:type="AxTableFieldEnum">
+			<Name>ContosoConfirmHold</Name>
+			<Label>@ContosoSales:ConfirmHold</Label>
+			<EnumType>NoYes</EnumType>
+		</AxTableField>
+		<AxTableField xmlns="" i:type="AxTableFieldUtcDateTime">
+			<Name>ContosoConfirmedDateTime</Name>
+			<Label>@ContosoSales:ConfirmedDateTime</Label>
+			<AllowEdit>No</AllowEdit>
+		</AxTableField>
+	</Fields>
+	<Indexes />
+	<Relations />
+</AxTableExtension>

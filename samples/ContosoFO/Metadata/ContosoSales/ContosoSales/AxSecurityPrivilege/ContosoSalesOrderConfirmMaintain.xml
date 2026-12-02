@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxSecurityPrivilege xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoSalesOrderConfirmMaintain</Name>
+	<Label>@ContosoSales:OrderConfirmPrivilege</Label>
+	<EntryPoints>
+		<AxSecurityEntryPointReference>
+			<Name>ContosoSalesOrderConfirm</Name>
+			<Grant>
+				<Invoke>Allow</Invoke>
+			</Grant>
+			<ObjectName>ContosoSalesOrderConfirm</ObjectName>
+			<ObjectType>MenuItemAction</ObjectType>
+		</AxSecurityEntryPointReference>
+	</EntryPoints>
+</AxSecurityPrivilege>

@@ -1,0 +1,10 @@
+{
+  "name": "d365fo-repo-explainer",
+  "description": "AI skills that explain an unfamiliar Dynamics 365 Finance and Supply Chain Management X++ repository (models, dependencies, entry points, key flows, integrations, risks) and write technical and functional design documents from the code. Read-only on source.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Nurlin Aberra"
+  },
+  "license": "MIT",
+  "keywords": ["dynamics-365", "finance-and-operations", "d365fo", "x++", "architecture", "documentation", "onboarding"]
+}

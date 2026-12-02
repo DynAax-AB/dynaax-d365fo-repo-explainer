@@ -1,0 +1,33 @@
+# SYNTHETIC SAMPLE: a simplified, made-up build pipeline for testing. Not from a real project.
+# Builds the ContosoSales and ContosoIntegration packages and publishes the output.
+
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: windows-latest
+
+variables:
+  MetadataPath: $(Build.SourcesDirectory)\Metadata
+  Packages: ContosoSales,ContosoIntegration
+
+steps:
+  - task: NuGetCommand@2
+    displayName: Restore compiler and reference packages
+    inputs:
+      command: restore
+      restoreSolution: Projects/ContosoFO.sln
+
+  - task: VSBuild@1
+    displayName: Build ContosoSales and ContosoIntegration
+    inputs:
+      solution: Projects/ContosoFO.sln
+      configuration: Release
+
+  - task: PublishBuildArtifacts@1
+    displayName: Publish build output
+    inputs:
+      PathtoPublish: $(Build.ArtifactStagingDirectory)
+      ArtifactName: packages

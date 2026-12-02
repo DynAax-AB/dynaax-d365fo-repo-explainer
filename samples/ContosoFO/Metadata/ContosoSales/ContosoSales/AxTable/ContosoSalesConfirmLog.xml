@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxTable xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoSalesConfirmLog</Name>
+	<SourceCode>
+		<Declaration><![CDATA[
+public class ContosoSalesConfirmLog extends common
+{
+}
+]]></Declaration>
+		<Methods>
+			<Method>
+				<Name>logResult</Name>
+				<Source><![CDATA[
+    public static void logResult(SalesId _salesId, NoYes _succeeded, str _message)
+    {
+        ContosoSalesConfirmLog log;
+
+        log.SalesId           = _salesId;
+        log.Succeeded         = _succeeded;
+        log.Message           = _message;
+        log.ConfirmedDateTime = DateTimeUtil::utcNow();
+        log.insert();
+    }
+
+]]></Source>
+			</Method>
+		</Methods>
+	</SourceCode>
+	<Label>@ContosoSales:ConfirmLogTable</Label>
+	<TableGroup>Transaction</TableGroup>
+	<SaveDataPerCompany>Yes</SaveDataPerCompany>
+	<Fields>
+		<AxTableField xmlns="" i:type="AxTableFieldString">
+			<Name>SalesId</Name>
+			<ExtendedDataType>SalesId</ExtendedDataType>
+			<Mandatory>Yes</Mandatory>
+		</AxTableField>
+		<AxTableField xmlns="" i:type="AxTableFieldEnum">
+			<Name>Succeeded</Name>
+			<EnumType>NoYes</EnumType>
+		</AxTableField>
+		<AxTableField xmlns="" i:type="AxTableFieldString">
+			<Name>Message</Name>
+			<ExtendedDataType>Description255</ExtendedDataType>
+		</AxTableField>
+		<AxTableField xmlns="" i:type="AxTableFieldUtcDateTime">
+			<Name>ConfirmedDateTime</Name>
+		</AxTableField>
+	</Fields>
+	<Indexes>
+		<AxTableIndex>
+			<Name>SalesIdx</Name>
+			<AllowDuplicates>Yes</AllowDuplicates>
+			<Fields>
+				<AxTableIndexField>
+					<DataField>SalesId</DataField>
+				</AxTableIndexField>
+			</Fields>
+		</AxTableIndex>
+	</Indexes>
+</AxTable>

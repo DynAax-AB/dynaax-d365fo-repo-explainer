@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxClass xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoSalesOrderConfirmContract</Name>
+	<SourceCode>
+		<Declaration><![CDATA[
+/// <summary>
+/// Parameters for confirming held sales orders.
+/// </summary>
+[DataContract]
+final class ContosoSalesOrderConfirmContract
+{
+    CustAccount custAccount;
+    TransDate   fromDeliveryDate;
+}
+]]></Declaration>
+		<Methods>
+			<Method>
+				<Name>parmCustAccount</Name>
+				<Source><![CDATA[
+    [DataMember('CustAccount'), SysOperationLabel(literalStr("@ContosoSales:CustAccount"))]
+    public CustAccount parmCustAccount(CustAccount _custAccount = custAccount)
+    {
+        custAccount = _custAccount;
+        return custAccount;
+    }
+
+]]></Source>
+			</Method>
+			<Method>
+				<Name>parmFromDeliveryDate</Name>
+				<Source><![CDATA[
+    [DataMember('FromDeliveryDate'), SysOperationLabel(literalStr("@ContosoSales:FromDeliveryDate"))]
+    public TransDate parmFromDeliveryDate(TransDate _fromDeliveryDate = fromDeliveryDate)
+    {
+        fromDeliveryDate = _fromDeliveryDate;
+        return fromDeliveryDate;
+    }
+
+]]></Source>
+			</Method>
+		</Methods>
+	</SourceCode>
+</AxClass>

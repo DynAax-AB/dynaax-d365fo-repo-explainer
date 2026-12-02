@@ -1,0 +1,60 @@
+name: Wrong or weak answer
+description: The explainer missed something or got it wrong, or a design document invented or left out facts.
+title: "[Answer] "
+labels: ["answer-quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the skills more accurate.
+        **Please don't paste customer code, names or secrets.** A small made-up example, or the sample repository in `samples/`, is best.
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - xpp-repo-explainer
+        - design-doc-writer
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - It missed a model, element, entry point or flow
+        - It stated something the files don't show
+        - A count or dependency is wrong
+        - The document invented a fact instead of marking a gap
+        - It changed or offered to change files
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What did you ask, and on what?
+      description: The prompt, and a made-up example or the sample it ran on.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: What was wrong with the answer?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it have said?
+      description: Link to Microsoft Learn if you can.
+  - type: dropdown
+    id: assistant
+    attributes:
+      label: Which assistant?
+      options:
+        - Claude Code
+        - Claude (web or desktop)
+        - Copilot Studio
+        - Other

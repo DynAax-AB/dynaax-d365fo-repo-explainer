@@ -1,0 +1,15 @@
+ConfirmFailed=Confirmation failed. See the Infolog for details.
+ ;Synthetic sample label file for testing. Not from a real system.
+ConfirmHold=Confirmation hold
+ConfirmLogEntity=Sales confirmation log
+ConfirmLogTable=Sales confirmation log
+ConfirmedDateTime=Confirmed date and time
+CustAccount=Customer account
+FromDeliveryDate=From delivery date
+HoldAfterConfirm=You can't put a confirmation hold on an order that is already confirmed.
+OrderConfirmCaption=Confirm held sales orders
+OrderConfirmHelp=Confirms open sales orders that are not on confirmation hold.
+OrderConfirmMenu=Confirm sales orders
+OrderConfirmPrivilege=Confirm sales orders
+OrdersConfirmed=%1 sales orders confirmed.
+WmsCallFailed=The warehouse system did not accept the confirmation for order %1.

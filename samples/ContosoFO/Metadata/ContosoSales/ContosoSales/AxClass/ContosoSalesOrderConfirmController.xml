@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxClass xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoSalesOrderConfirmController</Name>
+	<SourceCode>
+		<Declaration><![CDATA[
+/// <summary>
+/// Starts the confirmation of held sales orders, from the menu item or in batch.
+/// </summary>
+class ContosoSalesOrderConfirmController extends SysOperationServiceController implements BatchRetryable
+{
+}
+]]></Declaration>
+		<Methods>
+			<Method>
+				<Name>main</Name>
+				<Source><![CDATA[
+    public static void main(Args _args)
+    {
+        ContosoSalesOrderConfirmController controller = new ContosoSalesOrderConfirmController(
+            classStr(ContosoSalesOrderConfirmService),
+            methodStr(ContosoSalesOrderConfirmService, process),
+            SysOperationExecutionMode::Synchronous);
+
+        controller.parmDialogCaption("@ContosoSales:OrderConfirmCaption");
+        controller.startOperation();
+    }
+
+]]></Source>
+			</Method>
+			<Method>
+				<Name>isRetryable</Name>
+				<Source><![CDATA[
+    [Wrappable(true), Replaceable(true)]
+    public boolean isRetryable()
+    {
+        // Not retryable: a retry could send the same confirmation to the warehouse twice.
+        return false;
+    }
+
+]]></Source>
+			</Method>
+		</Methods>
+	</SourceCode>
+</AxClass>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up model descriptor for testing. Not from a real system. -->
+<AxModelInfo xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<AppliedUpdates xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+	<Customization>DoNotAllow</Customization>
+	<Description>Sends order confirmations to the warehouse system (synthetic sample).</Description>
+	<DisplayName>Contoso Integration</DisplayName>
+	<Id>1900000002</Id>
+	<Layer>14</Layer>
+	<Locked>false</Locked>
+	<ModelModule>ContosoIntegration</ModelModule>
+	<ModuleReferences xmlns:d2p1="http://schemas.microsoft.com/2003/10/Serialization/Arrays">
+		<d2p1:string>ApplicationFoundation</d2p1:string>
+		<d2p1:string>ApplicationPlatform</d2p1:string>
+		<d2p1:string>ApplicationSuite</d2p1:string>
+		<d2p1:string>ContosoSales</d2p1:string>
+	</ModuleReferences>
+	<Name>ContosoIntegration</Name>
+	<Publisher>Contoso</Publisher>
+	<VersionBuild>0</VersionBuild>
+	<VersionMajor>1</VersionMajor>
+	<VersionMinor>0</VersionMinor>
+	<VersionRevision>0</VersionRevision>
+</AxModelInfo>

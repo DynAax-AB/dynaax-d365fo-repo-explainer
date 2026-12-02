@@ -1,0 +1,14 @@
+{
+  "name": "d365fo-repo-explainer",
+  "description": "Free AI skills to understand an F&O X++ codebase and document it.",
+  "owner": {
+    "name": "Nurlin Aberra"
+  },
+  "plugins": [
+    {
+      "name": "d365fo-repo-explainer",
+      "source": "./",
+      "description": "Explains an F&O X++ repository with evidence from the files, and writes technical and functional design documents from the code."
+    }
+  ]
+}

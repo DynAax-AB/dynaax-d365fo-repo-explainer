@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. The address uses the reserved .example domain. -->
+<AxClass xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoIntWmsClient</Name>
+	<SourceCode>
+		<Declaration><![CDATA[
+/// <summary>
+/// Posts sales order confirmations to the warehouse management system (WMS).
+/// </summary>
+class ContosoIntWmsClient
+{
+    private const str Endpoint = 'https://wms.contoso.example/api/v1/order-confirmations';
+}
+]]></Declaration>
+		<Methods>
+			<Method>
+				<Name>construct</Name>
+				<Source><![CDATA[
+    public static ContosoIntWmsClient construct()
+    {
+        return new ContosoIntWmsClient();
+    }
+
+]]></Source>
+			</Method>
+			<Method>
+				<Name>sendOrderConfirmed</Name>
+				<Source><![CDATA[
+    public void sendOrderConfirmed(SalesId _salesId, CustAccount _custAccount)
+    {
+        System.Net.Http.HttpClient          client = new System.Net.Http.HttpClient();
+        str                                 body   = strFmt('{"salesOrder":"%1","customer":"%2"}', _salesId, _custAccount);
+        System.Net.Http.StringContent       content;
+        System.Net.Http.HttpResponseMessage response;
+
+        content  = new System.Net.Http.StringContent(body, System.Text.Encoding::get_UTF8(), 'application/json');
+        response = client.PostAsync(Endpoint, content).Result;
+
+        if (!response.get_IsSuccessStatusCode())
+        {
+            warning(strFmt("@ContosoSales:WmsCallFailed", _salesId));
+        }
+    }
+
+]]></Source>
+			</Method>
+		</Methods>
+	</SourceCode>
+</AxClass>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC SAMPLE: made-up element for testing. Not compiled. -->
+<AxMenuItemAction xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
+	<Name>ContosoSalesOrderConfirm</Name>
+	<HelpText>@ContosoSales:OrderConfirmHelp</HelpText>
+	<Label>@ContosoSales:OrderConfirmMenu</Label>
+	<Object>ContosoSalesOrderConfirmController</Object>
+	<ObjectType>Class</ObjectType>
+</AxMenuItemAction>
